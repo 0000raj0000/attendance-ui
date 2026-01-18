@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>form_webhooker</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  </head>
+  <body>
+    <main class="h-fit w-fit">
+      <section class="h-screen w-screen bg-[url('/bg-img.png')] flex justify-center items-center">
+        <form action="https://boatforclaz2.app.n8n.cloud/webhook-test/project-6" class="h-150 aspect-9/14 border-2 border-white/50 rounded-4xl bg-linear-180 from-black/50 to-80% backdrop-blur-xs flex flex-col relative overflow-hidden" style="box-shadow: 2px 2px 5px 2px rgba(0, 0, 0, 0.2) inset, -4px -4px 10px 10px rgba(0, 0, 0, 0.1);" id="mainForm" method="post">
+          <div class="h-full w-full absolute z-100 bg-white/90 flex flex-col items-center justify-center invisible" id="formOverlay">
+            <ul class="*:h-8 *:w-24 *:rounded-md" id="dbms">
+              <li class="bg-neutral-700/50"></li>
+              <li class="bg-neutral-600/50"></li>
+              <li class="bg-neutral-500/50"></li>
+              <li class="bg-neutral-400/50"></li>
+            </ul>
+            <i class="fa-regular fa-file text-5xl absolute text-neutral-500"></i>
+            <p class="rotate-y-180 text-xl uppercase">Card Stored</p>
+          </div>
+          <div class="h-25 w-25 rounded-full border-5 border-neutral-500/30 self-center mt-15 mb-5 overflow-hidden" id="account">
+            <img src="/account.png" alt="logo" height="200" width="200" class="brightness-150 relative z-10" id="accountImage">
+          </div>
+          <input type="text" value="Hiro Hamada" name="name" placeholder="Your Name" class="text-black/70 font-semibold self-center text-center text-2xl focus:outline-0 caret-white font-Space" id="name">
+          <input type="text" value="I am who" name="title" placeholder="Your Title" class="text-black/50 font-medium text-center font-Goldman focus:outline-0" id="title">
+          <div class="flex gap-2 justify-center w-full overflow-hidden mt-5" id="trends">
+            <div class="backdrop-blur-3xl rounded-2xl aspect-square h-24 flex flex-col justify-center" style="box-shadow: 2px 2px 2px 2px rgba(255,255,255, 0.5) inset,-2px -2px 0.2px 0.5px rgba(255, 255, 255, 0.1)inset;">
+              <input type="number" class="focus:outline-0 w-full text-center text-white font-bold text-4xl [&::-webkit-inner-spin-button]:w-0" value="111" min="0" max="200" name="projects">
+              <p class="text-neutral-200 font-bold text-center text-shadow-black/25 text-shadow-xs text-md">Projects</p>
+            </div>
+            <div class="backdrop-blur-3xl rounded-2xl aspect-square h-24 flex flex-col justify-center" style="box-shadow: 2px 2px 2px 2px rgba(255,255,255, 0.5) inset,-2px -2px 0.2px 0.5px rgba(255, 255, 255, 0.1)inset;">
+              <input type="number" class="focus:outline-0 w-full text-center text-white font-bold text-4xl" value="604" min="0" max="999" name="likes">
+              <p class="text-neutral-200 font-bold text-center text-shadow-black/25 text-shadow-xs text-md">Likes</p>
+            </div>
+            <div class="backdrop-blur-3xl rounded-2xl aspect-square h-24 flex flex-col justify-center" style="box-shadow: 2px 2px 2px 2px rgba(255,255,255, 0.5) inset,-2px -2px 0.2px 0.5px rgba(255, 255, 255, 0.1)inset;">
+              <input type="number" class="focus:outline-0 w-full text-center text-white font-bold text-4xl" value="245" max="999" min="0" name="comments">
+              <p class="text-neutral-200 font-bold text-center text-shadow-black/25 text-shadow-xs text-md">Comments</p>
+            </div>
+          </div>
+          <div class="flex gap-2 justify-center w-full overflow-hidden mt-5 px-10" id="links">
+            <div class="backdrop-blur-3xl rounded-2xl aspect-square h-24 flex justify-center items-center flex-1 text-white text-center text-xl" style="box-shadow: 2px 2px 2px 2px rgba(255,255,255, 0.5) inset,-2px -2px 0.2px 0.5px rgba(255, 255, 255, 0.1)inset;"><span><i class="fa-brands fa-linkedin"></i></span>LinkedIn</div>
+            <div class="backdrop-blur-3xl rounded-2xl aspect-square h-24 flex justify-center items-center flex-1 text-white text-center text-xl" style="box-shadow: 2px 2px 2px 2px rgba(255,255,255, 0.5) inset,-2px -2px 0.2px 0.5px rgba(255, 255, 255, 0.1)inset;"><span><i class="fa-brands fa-square-behance"></i></span>Behance</div>
+          </div>
+          <input type="hidden" name="ip">
+          <button type="submit" class="uppercase bg-white mx-10 rounded-full py-2 font-semibold font-Goldman my-6 mb-16 px-16 self-center text-md cursor-pointer active:border-0 focus:border-t-1 focus:outline-0 border-b-2 border-black/60 absolute bottom-0 text-nowrap" id="submitBtn"><span><i class="fa-brands fa-telegram mr-3"></i></span>Activate Card</button>
+        </form>
+      </section>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
